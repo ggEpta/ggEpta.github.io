@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="340" viewBox="0 0 390 340">
+  <g fill="#E98570" opacity="0.16">
+    <text x="24" y="58" font-family="Georgia,serif" font-size="29">♪</text>
+    <text x="292" y="154" font-family="Georgia,serif" font-size="25" transform="rotate(12 292 154)">♫</text>
+    <text x="92" y="300" font-family="Georgia,serif" font-size="23" transform="rotate(-10 92 300)">♪</text>
+  </g>
+  <g fill="#83B9A6" opacity="0.22">
+    <path d="M192 30l3.7 8.2 8.9.9-6.7 5.9 1.9 8.8-7.8-4.6-7.8 4.6 1.9-8.8-6.7-5.9 8.9-.9z"/>
+    <path d="M337 258l2.8 6.1 6.6.7-4.9 4.3 1.4 6.5-5.9-3.4-5.8 3.4 1.4-6.5-4.9-4.3 6.5-.7z" transform="rotate(12 337 267)"/>
+    <circle cx="52" cy="195" r="3"/><circle cx="257" cy="72" r="2.5"/><circle cx="144" cy="225" r="2"/>
+  </g>
+  <g fill="#D8B66C" opacity="0.20">
+    <path d="M288 27l2.1 4.7 5.1.5-3.8 3.4 1.1 5-4.5-2.6-4.5 2.6 1.1-5-3.8-3.4 5.1-.5z"/>
+    <path d="M28 274l2.1 4.7 5.1.5-3.8 3.4 1.1 5-4.5-2.6-4.5 2.6 1.1-5-3.8-3.4 5.1-.5z"/>
+    <circle cx="354" cy="81" r="2.2"/><circle cx="210" cy="180" r="2.5"/>
+  </g>
+</svg>
